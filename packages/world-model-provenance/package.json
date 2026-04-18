@@ -1,0 +1,18 @@
+{
+  "name": "@pshkv/world-model-provenance",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "World-model provenance with staleness thresholds and assumption ledger",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@pshkv/core": "workspace:*",
+    "@pshkv/gate-capability-tokens": "workspace:*",
+    "@pshkv/gate-policy-gateway": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
