@@ -1,0 +1,17 @@
+{
+  "name": "@pshkv/delegated-capability-chains",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Delegated-capability chains with handoff receipts and quorum rules for multi-agent coordination",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@pshkv/core": "workspace:*",
+    "@pshkv/gate-capability-tokens": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
