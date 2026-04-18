@@ -1,0 +1,18 @@
+{
+  "name": "@pshkv/degraded-connectivity",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Degraded-connectivity mode: offline T0/T1 autonomy with local buffer replay",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@pshkv/core": "workspace:*",
+    "@pshkv/gate-policy-gateway": "workspace:*",
+    "@pshkv/world-model-provenance": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
